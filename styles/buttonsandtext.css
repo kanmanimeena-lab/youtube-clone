@@ -1,0 +1,138 @@
+
+
+
+.new
+{
+font-family:Arial;
+color: rgb(236, 96, 15);
+font-size:15px;
+
+text-align:center;
+}
+.pro
+{
+  font-family:Arial;
+  font-size:20px;
+
+  font-weight:bold;
+  margin-top:5px;
+  text-align:center;
+  margin-bottom:3px;
+}
+.super
+{
+  font-family:arial;
+  font-size:35px;
+  font-weight:bold;
+  margin-top:2px;
+  text-align:center;
+  margin-bottom:3px;
+ 
+}
+
+
+.from
+{
+  font-family:arial;
+  text-align:center;
+  margin-top:6px;
+}
+.buy-button
+{
+  background-color: rgb(62, 153, 239);
+  color:white;
+  border-radius:10px;
+
+  border-style:none;
+  padding-left:13px;
+  padding-right:13px;
+  padding-top:6px;
+  padding-bottom:6px;
+margin:0 auto;
+display:block;
+}
+.nums
+{
+  margin-top:0;
+}
+.num
+{
+
+
+font-family:arial;
+font-size:25px;
+font-weight:bold;
+letter-spacing:2px ;
+margin-left:5px;
+margin-bottom:2px;
+
+
+
+
+
+}
+
+.usd
+{
+  font-family:arial;
+  color:rgb(129, 129, 129);
+  font-size:12px;
+  margin-left:7px;
+  
+}
+
+.today
+{
+  color:green;
+  font-family:arial;
+  font-size:12px;
+  letter-spacing:2px;
+}
+.after
+{
+  font-family: arial;
+   color:rgb(129, 129, 129);
+   font-size:20px;
+}
+.percentage
+{
+color:red;
+margin-left:3px
+}
+.free
+{
+  font-family:arial;
+  font-weight:bold;
+  font-size:20px;
+  text-align:right;
+}
+.free1
+{
+  color:grey;
+  margin-left:5px;
+  font-weight:normal;
+  
+
+}
+.web
+{
+  text-align:right;
+  font-family:arial;
+  font-size:18px;
+
+}
+.here
+{
+  font-family:arial;
+  font-size:20px;
+  text-align:right;
+}
+.chip
+{
+color:rgb(29, 203, 241);
+margin-left:4px;
+margin-right:4px;
+}
+
+
+

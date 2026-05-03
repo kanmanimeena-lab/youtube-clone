@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Nestedexp</title>
+  <style>
+.flexbox
+{
+  height: 100px;
+  display: flex;
+flex-direction: row;
+}
+.column
+{
+  background-color: lightcoral;
+  width:200px;
+}
+.column1
+{
+  width:400px;
+  background-color: lightblue;
+
+ 
+}
+.rows
+{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+
+}
+
+
+  </style>
+
+  <body>
+    <div class="flexbox">
+      <div class="column"></div>
+      <div class="column1">
+        <div>Row1</div>
+        <div class="rows">
+        <div class="row-items">ROW2</div>
+          <div class="row-items">Row2</div>
+      </div>
+    </div></div>
+  </body>
+</head>
+</html>

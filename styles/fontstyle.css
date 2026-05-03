@@ -1,0 +1,84 @@
+
+  .font
+  {
+    font-family:Tahoma;
+   font-size:25px;
+   font-weight:bold;
+   }
+.font1
+{
+  font-family:Arial;
+  font-size:30px;
+  font-weight:bold;
+  margin-bottom:5px;
+}
+.font2
+{
+  font-family:Arial;
+  font-size:15px;
+  margin-top:5px;
+  color:red;
+  margin-bottom:40px;
+
+}
+.HTML
+{
+  font-family:verdana;
+  font-size:20px;
+  font-weight:bold; 
+  margin-bottom:5px;
+}
+.pro
+{
+  font-family:verdana;
+  font-size:15px;
+  color:rgb(115, 115, 115);
+  margin-top:5px;
+  margin-bottom:30px;
+  
+}
+.skills
+{
+ font-family:verdana;
+ font-size:15px;
+ width:300px;
+
+}
+.get-button{
+  background-color: green;
+  border-style:none;
+  color:white;
+  border-bottom:10px;
+  padding-left:15px;
+  padding-right:15px;
+  padding-top:10px;
+  padding-bottom:10px;
+  border-radius:8px;
+  
+}
+.shopping
+{
+  font-family:Arial;
+  font-size:20px;
+  font-weight:bold;
+  margin-top:30px;
+  margin-bottom:5px ;
+
+}
+.apple
+{
+  font-family:arial;
+  font-size:12px;
+ margin-left:40Px;
+ margin-top:3px;
+
+}
+.learn{
+font-family:Arial;
+color:rgb(107, 55, 219);
+font-size: 12px;
+margin-left:70px;
+}
+
+
+

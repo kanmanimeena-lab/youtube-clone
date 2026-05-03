@@ -1,0 +1,166 @@
+
+.requestnow-button
+{
+background-color:black ;
+color: white;
+padding-left: 10px;
+padding-bottom:10px;
+padding-right:10px;
+padding-bottom:10px;
+padding-top:10px;
+border-color:red ;
+border-width:15px;
+border-style:solid;
+cursor:pointer;
+}
+.requestnow-button:hover
+{
+  opacity:0.5;
+}
+.requestnow-button:active
+{
+  opacity:0.8;
+}
+.addtocart-button
+{
+  background-color: yellow;
+  color:black;
+  padding-left:40px;
+  padding-right:40px;
+  padding-top:10px;
+  padding-bottom:10px;
+  cursor:pointer;
+  border-radius: 2px;
+border-width: 15px;
+border-style: solid;
+transition: background-color 0.15s;
+}
+.addtocart-button:hover
+{
+  background-color:orange;
+
+}
+.addtocart-button:active
+{
+  opacity:0.9;
+}
+
+.signup-button
+{
+  background-color: green;
+  color:white;
+  padding-left:20px;
+  padding-right:20px;
+  padding-top:10px;
+  padding-bottom:10px;
+  border-radius:10px;
+  border-style:none;
+  font-weight:bold;  
+  transition:box-shadow 0.15s;
+}
+.signup-button:hover
+{
+box-shadow:10px 10px 10px rgba(0, 35, 5, 0.15);
+}
+
+.getstarted-button
+{
+  background-color: blueviolet;
+  color:white;
+  padding-left:20px;
+  padding-right:20px;
+  padding-top:12px;
+  padding-bottom:12px;
+  border-radius:5px;
+border-style:none;
+font-weight:bold;
+margin-right:10px;
+transition:background-color 0.15s;
+}
+.getstarted-button:hover
+{
+  background-color: rgb(69, 1, 132);
+  color:rgb(246, 71, 55)
+  
+}
+.getstated-button:active
+{
+  opacity:0.5;
+}
+
+.Download-button
+{
+  background-color:white;
+  color:black;
+ padding-left:20px;
+  padding-right:20px;
+  padding-top:10px;
+  padding-bottom:10px;
+  transition:background-color 0.10s;
+ 
+}
+.download-button:hover
+{
+  background-color:black;
+  color:white;
+}
+.download-button:active
+{
+  opacity:0.8;
+}
+.applyoncompanywebsite-button
+{
+  background-color: blue;
+  color:white;
+  padding-left:20px;
+  padding-right:20px;
+  padding-top:10px;
+  padding-bottom:10px;
+  border-radius:20px;
+  border-style:none;
+  font-weight:bold;
+  margin-right:10x;
+  transition:box-shadow 0.15s;
+}
+.applyoncompanywebsite-button:hover
+{
+  box-shadow:10px 10px 10px rgba(67, 1, 147, 0.15);
+}
+.save-button
+{
+  border-color: rgb(2, 2, 110);
+  color:blue;
+  padding-top:8px;
+  padding-bottom:8px;
+  padding-left:20px;
+  padding-right:20px;
+  border-color:blue;
+  border-radius:10px;
+  margin-left:10px;
+  transition:backgroud-color 0.15s
+  
+}
+.save-button:hover
+{
+  background-color: rgb(2, 2, 239);
+  color:rgb(246, 237, 237)
+}
+.save-button:active
+{
+  opacity:0.5
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

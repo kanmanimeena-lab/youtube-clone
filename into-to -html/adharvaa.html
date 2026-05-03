@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ronaldo Click Game</title>
+
+<style>
+body{
+  text-align:center;
+  font-family:Arial;
+  background:#0b6623;
+  color:white;
+}
+
+#gameArea{
+  position:relative;
+  width:800px;
+  height:500px;
+  margin:auto;
+  border:3px solid white;
+  background:#1e8b3a;
+}
+
+#ronaldo{
+  position:absolute;
+  width:120px;
+  cursor:pointer;
+}
+
+button{
+  padding:10px 20px;
+  font-size:18px;
+  margin:10px;
+}
+
+.youtube{
+  background:red;
+  color:white;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>⚽ Ronaldo Click Game ⚽</h1>
+<p>Click Ronaldo as many times as possible in 20 seconds!</p>
+
+<h2>Score: <span id="score">0</span></h2>
+<h2>Time: <span id="time">20</span></h2>
+
+<button onclick="startGame()">Start Game</button>
+
+<br><br>
+
+<a href="https://youtube.com/@Adharvaa" target="_blank">
+<button class="youtube">📺 @Adharvaa@yt</button>
+</a>
+
+<br><br>
+
+<div id="gameArea">
+<img id="ronaldo" src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg">
+</div>
+
+<script>
+let score = 0;
+let time = 20;
+let gameRunning = false;
+
+const ronaldo = document.getElementById("ronaldo");
+const gameArea = document.getElementById("gameArea");
+
+ronaldo.style.display = "none";
+
+function startGame(){
+  score = 0;
+  time = 20;
+  gameRunning = true;
+
+  document.getElementById("score").innerText = score;
+  document.getElementById("time").innerText = time;
+
+  ronaldo.style.display = "block";
+  moveRonaldo();
+
+  let timer = setInterval(function(){
+    time--;
+    document.getElementById("time").innerText = time;
+
+    if(time <= 0){
+      clearInterval(timer);
+      gameRunning = false;
+      ronaldo.style.display = "none";
+      alert("Game Over! Your score: " + score);
+    }
+  },1000);
+}
+
+ronaldo.onclick = function(){
+  if(!gameRunning) return;
+
+  score++;
+  document.getElementById("score").innerText = score;
+  moveRonaldo();
+}
+
+function moveRonaldo(){
+  let x = Math.random() * (gameArea.clientWidth - 120);
+  let y = Math.random() * (gameArea.clientHeight - 120);
+
+  ronaldo.style.left = x + "px";
+  ronaldo.style.top = y + "px";
+}
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mini GTA Game</title>
+
+<style>
+body{
+  text-align:center;
+  font-family:Arial;
+  background:#111;
+  color:white;
+}
+
+#game{
+  width:800px;
+  height:500px;
+  margin:auto;
+  background:#2f2f2f;
+  border:4px solid white;
+  position:relative;
+  overflow:hidden;
+}
+
+#player{
+  width:40px;
+  height:40px;
+  background:red;
+  position:absolute;
+  left:380px;
+  top:230px;
+}
+
+.car{
+  width:50px;
+  height:25px;
+  background:yellow;
+  position:absolute;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🚗 Mini GTA Game</h1>
+<p>Move with WASD or Arrow Keys</p>
+
+<div id="game">
+  <div id="player"></div>
+</div>
+
+<script>
+const player = document.getElementById("player");
+let x = 380;
+let y = 230;
+const speed = 10;
+
+document.addEventListener("keydown", function(e){
+
+  if(e.key === "ArrowUp" || e.key === "w"){
+    y -= speed;
+  }
+
+  if(e.key === "ArrowDown" || e.key === "s"){
+    y += speed;
+  }
+
+  if(e.key === "ArrowLeft" || e.key === "a"){
+    x -= speed;
+  }
+
+  if(e.key === "ArrowRight" || e.key === "d"){
+    x += speed;
+  }
+
+  player.style.left = x + "px";
+  player.style.top = y + "px";
+});
+</script>
+
+</body>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mini GTA Game</title>
+
+<style>
+body{
+  text-align:center;
+  font-family:Arial;
+  background:#111;
+  color:white;
+}
+
+#game{
+  width:800px;
+  height:500px;
+  margin:auto;
+  background:#2f2f2f;
+  border:4px solid white;
+  position:relative;
+  overflow:hidden;
+}
+
+#player{
+  width:40px;
+  height:40px;
+  background:red;
+  position:absolute;
+  left:380px;
+  top:230px;
+}
+
+.car{
+  width:50px;
+  height:25px;
+  background:yellow;
+  position:absolute;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🚗 Mini GTA Game</h1>
+<p>Move with WASD or Arrow Keys</p>
+
+<div id="game">
+  <div id="player"></div>
+</div>
+
+<script>
+const player = document.getElementById("player");
+let x = 380;
+let y = 230;
+const speed = 10;
+
+document.addEventListener("keydown", function(e){
+
+  if(e.key === "ArrowUp" || e.key === "w"){
+    y -= speed;
+  }
+
+  if(e.key === "ArrowDown" || e.key === "s"){
+    y += speed;
+  }
+
+  if(e.key === "ArrowLeft" || e.key === "a"){
+    x -= speed;
+  }
+
+  if(e.key === "ArrowRight" || e.key === "d"){
+    x += speed;
+  }
+
+  player.style.left = x + "px";
+  player.style.top = y + "px";
+});
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cristiano Ronaldo Book</title>
+
+<style>
+body{
+  font-family: Georgia, serif;
+  background:#f4f1e8;
+  text-align:center;
+  padding:40px;
+}
+
+.book{
+  background:white;
+  max-width:700px;
+  margin:auto;
+  padding:40px;
+  border-radius:10px;
+  box-shadow:0 0 20px rgba(0,0,0,0.2);
+}
+
+h1{
+  color:#0b6623;
+}
+
+img{
+  width:250px;
+  border-radius:10px;
+}
+
+.page{
+  margin-top:20px;
+  text-align:left;
+  line-height:1.6;
+}
+
+button{
+  padding:10px 20px;
+  margin-top:20px;
+  font-size:16px;
+  cursor:pointer;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="book">
+
+<h1>📖 Cristiano Ronaldo</h1>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg">
+
+<div id="content" class="page"></div>
+
+<button onclick="nextPage()">Next Page ➜</button>
+
+</div>
+
+<script>
+
+const pages = [
+
+"Page 1: Cristiano Ronaldo was born on February 5, 1985 in Madeira, Portugal. He grew up in a small home but dreamed of becoming the best football player in the world.",
+
+"Page 2: Ronaldo started his professional career at Sporting Lisbon. His amazing skills quickly caught the attention of Manchester United.",
+
+"Page 3: At Manchester United he became a global star. He won many trophies and his first Ballon d'Or.",
+
+"Page 4: Ronaldo later played for Real Madrid where he scored hundreds of goals and won the Champions League many times.",
+
+"Page 5: Today Ronaldo is one of the most famous athletes in the world and inspires millions of fans with hard work and dedication."
+
+];
+
+let currentPage = 0;
+
+function showPage(){
+  document.getElementById("content").innerText = pages[currentPage];
+}
+
+function nextPage(){
+  currentPage++;
+
+  if(currentPage >= pages.length){
+    currentPage = 0;
+  }
+
+  showPage();
+}
+
+showPage();
+
+</script>
+
+</body>
+</html>
